@@ -11,7 +11,7 @@
 
 MODULE_LICENSE("GPL");
 MODULE_AUTHOR("Nikolai");
-MODULE_DESCRIPTION("Linux module");
+MODULE_DESCRIPTION("Linux module v2");
 
 static DEFINE_MUTEX(list_lock);
 
